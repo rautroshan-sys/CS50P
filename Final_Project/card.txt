@@ -1,0 +1,4 @@
+What is the capital of France?|Paris
+2 + 2 equals what?|4
+What language is this project written in?|Python
+What planet do we live on?|Earth

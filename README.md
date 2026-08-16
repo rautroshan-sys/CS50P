@@ -1,75 +1,146 @@
-# CS50P — Problem Sets
+# CS50P – Harvard's Introduction to Programming with Python
 
-![Course](https://img.shields.io/badge/Course-CS50P-A31F34?style=flat-square)
-![Language](https://img.shields.io/badge/Language-Python-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Problem%20Sets-Complete-brightgreen?style=flat-square)
+![CS50P](https://img.shields.io/badge/Harvard-CS50P-red)
+![Language](https://img.shields.io/badge/Language-Python-blue)
+![Status](https://img.shields.io/badge/Progress-Completed-green)
 
-Harvard's CS50P (Introduction to Programming with Python), completed end-to-end from Week 0 through Week 9. This repo contains all problem set solutions. The final project is tracked in a separate repository.
+This repository contains my solutions, notes, and final project from **CS50P – Harvard University's Introduction to Programming with Python**.
+CS50P teaches Python fundamentals including functions, exceptions, libraries, unit testing, file I/O, regular expressions, and object-oriented programming.
 
-## Overview
+---
+
+# Course Information
+
+* **Course:** CS50P – Introduction to Programming with Python
+* **University:** Harvard University
+* **Instructor:** David J. Malan
+* **Platform:** edX / YouTube
+* **Language Covered:** Python
+* **Topics:** Functions, Conditionals, Loops, Exceptions, Libraries, Unit Tests, File I/O, Regex, OOP
+
+---
+
+# CS50P Progress Tracker
+
+Tick the box once the lecture and problem set are completed.
+
+* [x] Week 0 – Functions, Variables
+* [x] Week 1 – Conditionals
+* [x] Week 2 – Loops
+* [x] Week 3 – Exceptions
+* [x] Week 4 – Libraries
+* [x] Week 5 – Unit Tests
+* [x] Week 6 – File I/O
+* [x] Week 7 – Regular Expressions
+* [x] Week 8 – Object-Oriented Programming
+* [x] Week 9 – Et Cetera
+* [x] Final Project
+
+---
+
+# Weekly Topics
 
 | Week | Topic | Status |
-|------|-------|--------|
-| 0 | Functions, Variables | ✅ Complete |
-| 1 | Conditionals | ✅ Complete |
-| 2 | Loops | ✅ Complete |
-| 3 | Exceptions | ✅ Complete |
-| 4 | Libraries | ✅ Complete |
-| 5 | Unit Tests | ✅ Complete |
-| 6 | File I/O | ✅ Complete |
-| 7 | Regular Expressions | ✅ Complete |
-| 8 | Object-Oriented Programming | ✅ Complete |
-| 9 | Et Cetera | Inomplete |
+|-----|------|------|
+| Week 0 | [Functions, Variables](week0) | ✅ Completed |
+| Week 1 | [Conditionals](week1) | ✅ Completed |
+| Week 2 | [Loops](week2) | ✅ Completed |
+| Week 3 | [Exceptions](week3) | ✅ Completed |
+| Week 4 | [Libraries](week4) | ✅ Completed |
+| Week 5 | [Unit Tests](week5) | ✅ Completed |
+| Week 6 | [File I/O](week6) | ✅ Completed |
+| Week 7 | [Regular Expressions](week7) | ✅ Completed |
+| Week 8 | [Object-Oriented Programming](week8) | ✅ Completed |
+| Week 9 | [Et Cetera](week9) | ✅ Completed |
+| Final Project | [Flashcard Quiz](final_project) | ✅ Completed |
 
-## Tech Stack
+---
 
-- **Language:** Python 3
-- **Libraries:** `pytest`, `requests`, `Pillow`, `re`, `csv`, `math`, and other standard/third-party modules as required per week
-- **Tools:** `pip`, `pytest`, VS Code, Git
-
-## Topics Covered
-
-- **Functions & variables** — writing and calling functions, basic I/O, formatted output
-- **Conditionals** — if/elif/else logic, `match` statements, input validation
-- **Loops** — `for`/`while` loops, nested loops, loop control
-- **Exceptions** — try/except/else/finally, catching specific error types, defensive input handling
-- **Libraries** — installing and using third-party packages from PyPI, working with external APIs
-- **Unit tests** — writing testable functions, `pytest` conventions, testing expected failures
-- **File I/O** — reading/writing files and CSVs, basic image manipulation with Pillow
-- **Regular expressions** — pattern matching, capture groups, validating structured input
-- **Object-oriented programming** — classes, encapsulation, `@property`, dunder methods, basic inheritance
-- **Et cetera** — generators, comprehensions, decorators, and a first introduction to Flask
-
-## Skills Gained
-
-- Writing clean, testable Python functions with clear single responsibilities
-- Defensive programming — validating input and handling errors without hiding real bugs
-- Working with external APIs and third-party libraries by reading documentation rather than guessing
-- Test-driven habits using `pytest`, applied directly to later personal projects
-- File and data handling — CSV processing, image manipulation, structured text parsing with regex
-- Object-oriented design — when a class is the right tool versus when a plain function is simpler
-- A working first exposure to Flask, which became the direct foundation for the CS50x final project
-
-## Repository Structure
+# Repository Structure
 
 ```
 cs50p-psets/
+│
 ├── week0/
 ├── week1/
 ├── week2/
-├── ...
+├── week3/
+├── week4/
+├── week5/
+├── week6/
+├── week7/
+├── week8/
 ├── week9/
 └── final_project/
 ```
 
-Each week's directory contains the corresponding problem set solutions, a short `README.md` covering that week's overview, concepts, tools, and takeaways, along with any required starter or data files.
+Each folder contains:
+* Problem set solutions
+* A short `README.md` covering that week's overview, concepts, tools, and takeaways
 
-## Setup
+---
 
-```bash
-git clone https://github.com/rautroshan-sys/cs50p-psets.git
-cd cs50p-psets
-pip install -r requirements.txt   # if a given week/project needs third-party packages
-```
+# Problem Sets Included
 
-Individual problems can be run directly with `python problem_name.py`. Weeks with tests can be run with `pytest test_problem_name.py`.
+Some problems solved in this repository:
+* Indoor Voice
+* Meal Time
+* Home Improvement
+* Nutrition Facts
+* Grocery List
+* Little Professor
+* Working 9 to 5
+* Emojize
+* Guessing Game
+* Testing a Vault
+* Twttr
+* Coke Machine
+* Regular Expressions of Emotion
+
+---
+
+# Technologies Used
+
+* Python
+* `pytest`
+* `requests`
+* `Pillow`
+* `re`, `csv`, `math`, `json`
+
+---
+
+# Final Project
+
+**Flashcard Quiz** — a command-line flashcard app that loads question/answer pairs from a text file, quizzes the user one at a time, and reports a final score. Built with a focus on clean, testable functions and full `pytest` coverage.
+
+---
+
+## 🧠 Skills Gained
+
+- Writing clean, testable Python functions with clear single responsibilities
+- Defensive programming — exception handling without hiding real bugs
+- Working with third-party libraries and external APIs
+- Test-driven habits using `pytest`
+- File handling — reading/writing text, CSV, and structured data
+- Object-oriented design fundamentals
+- A first working exposure to Flask, carried forward into later projects
+
+---
+
+## 🎓 Certificate
+
+[Add certificate link here once issued]
+
+---
+
+# Author
+
+**Roshan Raut**
+GitHub: https://github.com/rautroshan-sys
+
+---
+
+# Disclaimer
+
+All assignments belong to Harvard University's CS50 course.
+This repository contains my personal solutions for learning purposes.
