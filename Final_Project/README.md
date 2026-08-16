@@ -10,4 +10,28 @@ The project consists of three main files. `project.py` contains the program logi
 
 I chose a simple `question|answer` format so flashcards can be easily created and edited in a text editor without needing a complicated format. The deck is shuffled before each quiz, and incorrect answers are collected and displayed at the end for review.
 
+#### Features:
+
+* Loads flashcards from a text file
+* Randomizes questions
+* Checks answers ignoring case and extra spaces
+* Tracks the score
+* Shows incorrect answers for review
+* Includes pytest tests
+
+#### Project Structure:
+
+```text
+Final_Project/
+├── README.md
+├── flashcards.txt
+├── project.py
+└── test_project.py
+```
+
+* `project.py` — Main application and quiz logic
+* `test_project.py` — Tests for the project functions
+* `flashcards.txt` — Sample question-and-answer deck
+* `README.md` — Project documentation
+
 This was CS50P.
