@@ -24,4 +24,6 @@ def test_quiz_score(monkeypatch):
     cards = [("What is 2+2?", "4"), ("Capital of France?", "Paris")]
     answers = iter(["4", "wrong"])
     monkeypatch.setattr("builtins.input", lambda _: next(answers))
-    assert quiz(cards) == 1
+    score, missed = quiz(cards)
+    assert score == 1
+    assert missed == [("Capital of France?", "Paris")]
