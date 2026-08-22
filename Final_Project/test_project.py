@@ -1,14 +1,14 @@
 from project import load, correct, quiz
 
 
-def test_load(tmp_path):
-    file = tmp_path / "cards.txt"
+def test_load(tmp):
+    file = tmp / "cards.txt"
     file.write_text("What is 2+2?|4\nCapital of France?|Paris\n")
     assert load(str(file)) == [("What is 2+2?", "4"), ("Capital of France?", "Paris")]
 
 
-def test_load_skips_blank_lines(tmp_path):
-    file = tmp_path / "cards.txt"
+def test_load_skips_blank_lines(tmp):
+    file = tmp / "cards.txt"
     file.write_text("What is 2+2?|4\n\n\nCapital of France?|Paris\n")
     assert len(load(str(file))) == 2
 
